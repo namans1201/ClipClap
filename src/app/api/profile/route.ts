@@ -12,7 +12,7 @@ const PROFILE: ProfileData = {
   tagline: 'AI/ML & Full-Stack',
   avatar: '/naman-avatar.webp',
   socials: {
-    website:  'https://naman1201.vercel.app/',
+    website:  'https://namanshrimal.vercel.app/',
     github:   'https://github.com/Namans12',
     linkedin: 'https://linkedin.com/in/naman-shrimal12/',
   },
